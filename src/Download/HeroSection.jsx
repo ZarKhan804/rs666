@@ -4,7 +4,7 @@ export default function HeroSection() {
   const gameImage =
     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB_WP8_RE8VQ3n5hRA6qQGwJ17yuor8qbHdXmmqvmLz4yzvNfun1p7YVcg&s=10";
 
-  const gameUrl = "https://666rs2fs.com/s/80A66581142";
+  const gameUrl = "https://666rs3fk.com/s/80A66581142";
 
   return (
     <section
